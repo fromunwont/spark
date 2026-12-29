@@ -6,9 +6,9 @@ Spark is an LLM inference and optimization engine built from scratch in Rust, de
 
 By combining custom compute kernels, advanced model compression, and hardware-aware memory management, Spark aims to reduce the computational and memory requirements of modern language models without compromising their capabilities.
 
-Developed by [Neutron Yazılım](https://github.com/neutronyazilim).
+Developed by [Unwont](https://github.com/fromunwont).
 
-[Documentation](docs/) · [Issues](https://github.com/neutronyazilim/spark/issues) · [Pulsar](https://github.com/neutronyazilim/pulsar) · [Türkçe](README_tr.md)
+[Documentation](docs/) · [Issues](https://github.com/fromunwont/spark/issues) · [Pulsar](https://github.com/fromunwont/pulsar) · [Türkçe](README_tr.md)
 
 ---
 
@@ -90,7 +90,7 @@ Support for additional model architectures is planned.
 
 ### Pulsar
 
-[Pulsar](https://github.com/neutronyazilim/pulsar) is a language model family developed by Neutron Yazılım alongside Spark.
+[Pulsar](https://github.com/fromunwont/pulsar) is a language model family developed by Unwont alongside Spark.
 
 While Spark focuses on efficient model execution, Pulsar explores model architectures and representations designed for resource-constrained inference.
 
@@ -224,7 +224,7 @@ Research features may change substantially before becoming part of a stable rele
 Clone the repository:
 
 ```bash
-git clone https://github.com/neutronyazilim/spark.git
+git clone https://github.com/fromunwont/spark.git
 cd spark
 ```
 
@@ -453,13 +453,13 @@ Contributions are welcome. Please read our [Contribution Guidelines](CONTRIBUTIN
 
 ## Support
 
-Spark is independently developed by Neutron Yazılım.
+Spark is independently developed by Unwont.
 
 We welcome collaboration with researchers, hardware manufacturers, infrastructure providers, and developers interested in efficient machine learning.
 
 For research collaboration, hardware support, infrastructure sponsorship, or other inquiries, contact us through our official website.
 
-[neutronyazilim.com.tr](https://neutronyazilim.com.tr)
+[unwont.com](https://unwont.com)
 
 ## License
 
@@ -469,4 +469,4 @@ Model weights and third-party assets may be subject to separate licensing and di
 
 ---
 
-Developed by [Neutron Yazılım](https://github.com/neutronyazilim).
+Developed by [Unwont](https://github.com/fromunwont).
