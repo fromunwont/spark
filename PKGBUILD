@@ -1,11 +1,11 @@
-# Maintainer: naevui <deniz@neutronyazilim.com.tr>
+# Maintainer: naevui <deniz@unwont.com>
 pkgname=spark-llm-git
 _pkgname=spark
 pkgver=0.1.0.r5.g273fe8e
 pkgrel=1
 pkgdesc='GGUF LLM inference engine with automatic CUDA acceleration and CPU fallback'
 arch=('x86_64')
-url='https://github.com/neutronyazilim/spark'
+url='https://github.com/fromunwont/spark'
 license=('MIT')
 depends=('gcc-libs')
 makedepends=('cargo' 'git')
